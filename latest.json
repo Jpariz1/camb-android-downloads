@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.jpariz1.comeatmebro",
-  "versionCode": 49,
-  "versionName": "0.6.7",
-  "downloadUrl": "https://github.com/Jpariz1/camb-android-downloads/releases/download/v0.6.7/ComeAtMeBro-0.6.7.apk",
-  "sizeBytes": 317874698,
-  "sha256": "23c460b632ce4fec88e897c83a08c94b78e87926e738e4e40c37cdfa81303ca3",
-  "notes": "Android phone update. Tap Update App to check and download directly in CAMB. No GitHub login required. Confirm installation when Android prompts you."
+  "versionCode": 50,
+  "versionName": "0.6.8",
+  "downloadUrl": "https://github.com/Jpariz1/camb-android-downloads/releases/download/v0.6.8/ComeAtMeBro-0.6.8.apk",
+  "sizeBytes": 317892262,
+  "sha256": "17cb2550419ab1774a199e603ca3eb21803b3354a63dd0f6caf092eaef9cea87",
+  "notes": "Quest ringside menu, touch fighter selection, Viggle Dojo, training and 3D city travel. Tap Update App to check and download directly in CAMB. No GitHub login required. Confirm installation when Android prompts you."
 }
