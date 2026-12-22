@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.jpariz1.comeatmebro",
-  "versionCode": 51,
-  "versionName": "0.6.9",
-  "downloadUrl": "https://github.com/Jpariz1/camb-android-downloads/releases/download/v0.6.9/ComeAtMeBro-0.6.9.apk",
-  "sizeBytes": 317893684,
-  "sha256": "84d5665f55e37d6d3c1d3b3375db6c647606051d70e8cd55bc023dcebbc41c3c",
-  "notes": "Spike stays stationary as a local opponent. Shared ringside controls and combat rules for Android and Quest."
+  "versionCode": 52,
+  "versionName": "0.6.10",
+  "downloadUrl": "https://github.com/Jpariz1/camb-android-downloads/releases/download/v0.6.10/ComeAtMeBro-0.6.10.apk",
+  "sizeBytes": 317904140,
+  "sha256": "19fd5df9ac2735fc287c61b9410a8331cb9982f961c27d38c28f2a3492471507",
+  "notes": "Village Contact Practice: tap Punch or Kick, or drag in eight directions and release. Move forward and back, jump, hold Block and tap Test Guard."
 }
